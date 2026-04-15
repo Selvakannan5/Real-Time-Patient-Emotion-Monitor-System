@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*$py.class
+fer2013_dataset/
+*.h5
+.env
+.venv/
+venv/
